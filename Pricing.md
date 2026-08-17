@@ -1,31 +1,49 @@
-# Pricing / Precios
+# Precios / Pricing
 
 **🇪🇸 [Español](#-español) · 🇬🇧 [English](#-english)**
 
 ## 🇪🇸 Español
 
-El stack GSAP + R3F posiciona el servicio en el segmento de *animaciones personalizadas*
-(1.000–3.000 € en España), no en el de landing básica. Precios validados con mercado jun-2026.
+Los precios de este servicio viven en el catálogo, que es donde se mantienen al día y
+donde cada encargo lleva su alcance y su plazo por escrito:
 
-| Paquete | Incluye | Workana (USD) | España (EUR) |
-|---|---|---|---|
-| **Express** | 1 landing, 4 secciones, 3 módulos, deploy | 350–600 | 600–900 € |
-| **Premium** | Landing completa, 6-8 secciones, 6 módulos, imágenes, 1 ronda | 800–1.500 | 1.200–2.000 € |
-| **Cinematic 3D** | Premium + sección 3D R3F | 1.500–2.800 | 2.000–3.500 € |
+→ **[Ficha del servicio](https://mindset-code.com/es/codigo/web-cinematica)** ·
+**[Encargos con precio cerrado](https://mindset-code.com/es/express)** ·
+**[Diseño web](https://mindset-code.com/es/services/diseno-web)**
 
-**Pago:** 50% inicio / 50% entrega (> USD 1.500: 40/30/30). Fuentes: creasitios.com, bossbyte.es, propulsia.es, blog.workana.com.
+Esta página documenta el **posicionamiento** que sustenta esa decisión, no la oferta.
+
+### Dónde sitúa el stack a este trabajo
+
+GSAP + React Three Fiber colocan el trabajo en el segmento de **animación a medida**, no
+en el de landing básica: la diferencia no es estética, es que el movimiento se construye
+en código y se puede modificar después, en lugar de venir horneado en un vídeo.
+
+En el mercado español ese segmento se movía en torno a los **1.000–3.000 €** según un
+sondeo de junio de 2026 sobre creasitios.com, bossbyte.es y propulsia.es.
+
+> Ese rango es un dato con fecha de caducidad. Si se va a citar, se vuelve a comprobar en
+> la fuente antes de usarlo.
 
 ---
 
 ## 🇬🇧 English
 
-The GSAP + R3F stack positions the service in the *custom animations* tier
-(€1,000–3,000 in Spain), not the basic-landing tier. Pricing validated against the Jun-2026 market.
+Pricing for this service lives in the catalogue, which is where it is kept current and
+where every engagement carries its scope and deadline in writing:
 
-| Package | Includes | Workana (USD) | Spain (EUR) |
-|---|---|---|---|
-| **Express** | 1 landing, 4 sections, 3 modules, deploy | 350–600 | €600–900 |
-| **Premium** | Full landing, 6-8 sections, 6 modules, images, 1 round | 800–1,500 | €1,200–2,000 |
-| **Cinematic 3D** | Premium + R3F 3D section | 1,500–2,800 | €2,000–3,500 |
+→ **[Service page](https://mindset-code.com/en/codigo/web-cinematica)** ·
+**[Fixed-price engagements](https://mindset-code.com/en/express)**
 
-**Payment:** 50% upfront / 50% on delivery (> USD 1,500: 40/30/30). Sources: creasitios.com, bossbyte.es, propulsia.es, blog.workana.com.
+This page documents the **positioning** behind that decision, not the offer.
+
+### Where the stack places this work
+
+GSAP + React Three Fiber place the work in the **custom animation** tier rather than the
+basic-landing tier. The difference is not aesthetic: the motion is built in code and can
+be changed later, instead of being baked into a video.
+
+In the Spanish market that tier sat around **€1,000–3,000** according to a June 2026
+survey of creasitios.com, bossbyte.es and propulsia.es.
+
+> That range has an expiry date. Check the source again before quoting it.

@@ -17,8 +17,9 @@ webs planas en landings premium animadas con GSAP + React Three Fiber, a coste d
 - **[[Pricing]]** — paquetes y precios validados con mercado 2026
 
 ### En una frase
-Tomo tu web actual y te entrego en 48 h una landing premium con animaciones cinematográficas
-— el tipo de web que normalmente cuesta miles, sin coste de herramientas recurrente.
+Convierte una web plana en una landing premium con animación construida en código, no en
+vídeo: se puede modificar después. El alcance, el plazo y el precio de cada encargo van por
+escrito en su [ficha](https://mindset-code.com/es/codigo/web-cinematica).
 
 ---
 
@@ -33,5 +34,6 @@ websites into premium animated landing pages with GSAP + React Three Fiber, at z
 - **[[Pricing]]** — packages and market-validated 2026 pricing
 
 ### In one line
-I take your current website and deliver, in 48h, a premium landing with cinematic animations
-— the kind of site that usually costs thousands, with no recurring tooling cost.
+Turns a flat website into a premium landing whose motion is built in code rather than baked
+into a video, so it can be changed later. Scope, deadline and price for each engagement are
+set out in writing on its [service page](https://mindset-code.com/en/codigo/web-cinematica).
